@@ -1,0 +1,8 @@
+{
+  "name": "Gold Live Fitness - Luxury Training Club",
+  "description": "A high-end fitness club website featuring luxury training programs, class schedules, and an AI-powered fitness assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
